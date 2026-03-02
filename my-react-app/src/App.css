@@ -1,0 +1,12 @@
+.App {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+.main-title {
+  text-align: center;
+  padding: 40px 0 20px;
+  font-size: 2rem;
+  color: #222;
+}
