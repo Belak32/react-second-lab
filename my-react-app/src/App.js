@@ -1,4 +1,5 @@
 import React from 'react';
+import ProfileCard from './ProfileCard';
 import CardList from './components/CardList/CardList';
 import './App.css';
 
@@ -37,9 +38,34 @@ const cardsData = [
 
 function App() {
   return (
-    <div className="App">
-      <h1 className="main-title">Галерея карток</h1>
-      <CardList cards={cardsData} />
+    // Використовуємо класи Tailwind для фону та відступів всієї сторінки
+    <div className="min-h-screen bg-gray-100 py-10 px-4">
+      
+      {/* Секція Лабораторної №15: Картка профілю */}
+      <header className="mb-16">
+        <h1 className="text-center text-3xl font-extrabold text-gray-900 mb-8 uppercase tracking-widest">
+          Мій Профіль
+        </h1>
+        <ProfileCard />
+      </header>
+
+      <hr className="border-t-2 border-gray-300 w-1/2 mx-auto mb-16" />
+
+      {/* Секція Лабораторної №12: Галерея */}
+      <main>
+        <h2 className="text-center text-4xl font-bold text-gray-800 mb-10">
+          Галерея карток
+        </h2>
+        
+        {/* Контейнер для списку карток зі стилями Tailwind */}
+        <div className="container mx-auto">
+          <CardList cards={cardsData} />
+        </div>
+      </main>
+
+      <footer className="mt-20 text-center text-gray-500 text-sm">
+        © 2026 Ярослав Черненко | НУБіП | КН-24002б
+      </footer>
     </div>
   );
 }
